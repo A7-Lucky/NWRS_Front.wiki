@@ -1,6 +1,12 @@
 <html>
 <body>
-<!--StartFragment--><h1 style="box-sizing: border-box; font-size: 2em; margin-top: 0px !important; margin-right: 0px; margin-bottom: 16px; margin-left: 0px; font-weight: 600; line-height: 1.25; padding-bottom: 0.3em; border-bottom: 1px solid var(--color-border-muted); color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">A7-Lucky<g-emoji class="g-emoji" alias="four_leaf_clover" fallback-src="https://github.githubassets.com/images/icons/emoji/unicode/1f340.png" style="box-sizing: border-box; display: inline-block; min-width: 1ch; font-family: &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;; font-size: 1em; font-weight: 400; line-height: 1; vertical-align: -0.075em; font-style: normal !important;">🍀</g-emoji></h1><h1 style="box-sizing: border-box; font-size: 2em; margin: 24px 0px 16px; font-weight: 600; line-height: 1.25; padding-bottom: 0.3em; border-bottom: 1px solid var(--color-border-muted); color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><a id="user-content-프로젝트-주제" class="anchor" aria-hidden="true" href="https://github.com/A7-Lucky/NWRS/wiki#%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A3%BC%EC%A0%9C" style="box-sizing: border-box; background-color: transparent; color: var(--color-accent-fg); text-decoration: none; float: left; padding-right: 4px; margin-left: -20px; line-height: 1;"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>프로젝트 주제</h1><p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 16px; color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">DRF(Django Rest Framework), ML(Machine Learning)을 활용한 네이버 웹툰 추천 시스템</p><hr style="box-sizing: content-box; height: 0.25em; overflow: hidden; margin: 24px 0px; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial; background-color: var(--color-border-default); border: 0px; padding: 0px; color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><h1 style="box-sizing: border-box; font-size: 2em; margin: 24px 0px 16px; font-weight: 600; line-height: 1.25; padding-bottom: 0.3em; border-bottom: 1px solid var(--color-border-muted); color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><a id="user-content-팀원-소개" class="anchor" aria-hidden="true" href="https://github.com/A7-Lucky/NWRS/wiki#%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C" style="box-sizing: border-box; background-color: transparent; color: var(--color-accent-fg); text-decoration: none; float: left; padding-right: 4px; margin-left: -20px; line-height: 1;"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>팀원 소개</h1>
+<h1>A7-Lucky🍀</h1>
+
+<h1>프로젝트 주제</h1>
+<p>DRF(Django Rest Framework), ML(Machine Learning)을 활용한 네이버 웹툰 추천 시스템</p>
+<hr>
+<h1>팀원 소개</h1>
+
 
 직책 | 이름 | 이메일
 -- | -- | --
@@ -10,285 +16,345 @@
 팀원 | 김재원 | jaewoniik94@gmail.com
 팀원 | 조인걸 | whdlsrjf91@naver.com
 
-<hr style="box-sizing: content-box; height: 0.25em; overflow: hidden; margin: 24px 0px; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial; background-color: var(--color-border-default); border: 0px; padding: 0px; color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><h1 style="box-sizing: border-box; font-size: 2em; margin: 24px 0px 16px; font-weight: 600; line-height: 1.25; padding-bottom: 0.3em; border-bottom: 1px solid var(--color-border-muted); color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><a id="user-content--팀원별-역할-1" class="anchor" aria-hidden="true" href="https://github.com/A7-Lucky/NWRS/wiki#-%ED%8C%80%EC%9B%90%EB%B3%84-%EC%97%AD%ED%95%A0-1" style="box-sizing: border-box; background-color: transparent; color: var(--color-accent-fg); text-decoration: none; float: left; padding-right: 4px; margin-left: -20px; line-height: 1;"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a><strong style="box-sizing: border-box; font-weight: 600;"><g-emoji class="g-emoji" alias="sunglasses" fallback-src="https://github.githubassets.com/images/icons/emoji/unicode/1f60e.png" style="box-sizing: border-box; display: inline-block; min-width: 1ch; font-family: &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;; font-size: 1em; font-weight: 400; line-height: 1; vertical-align: -0.075em; font-style: normal !important;">😎</g-emoji><span> </span>팀원별 역할</strong></h1><ul style="box-sizing: border-box; padding-left: 2em; margin-top: 0px; margin-bottom: 16px; color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><li style="box-sizing: border-box;">백엔드 : 조인걸, 김재원</li><li style="box-sizing: border-box; margin-top: 0.25em;">프론트엔드 : 이현재</li><li style="box-sizing: border-box; margin-top: 0.25em;">AI : 김규현, 천승현</li></ul><hr style="box-sizing: content-box; height: 0.25em; overflow: hidden; margin: 24px 0px; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial; background-color: var(--color-border-default); border: 0px; padding: 0px; color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><h1 style="box-sizing: border-box; font-size: 2em; margin: 24px 0px 16px; font-weight: 600; line-height: 1.25; padding-bottom: 0.3em; border-bottom: 1px solid var(--color-border-muted); color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><a id="user-content--우리팀의-약속-1" class="anchor" aria-hidden="true" href="https://github.com/A7-Lucky/NWRS/wiki#-%EC%9A%B0%EB%A6%AC%ED%8C%80%EC%9D%98-%EC%95%BD%EC%86%8D-1" style="box-sizing: border-box; background-color: transparent; color: var(--color-accent-fg); text-decoration: none; float: left; padding-right: 4px; margin-left: -20px; line-height: 1;"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a><strong style="box-sizing: border-box; font-weight: 600;"><g-emoji class="g-emoji" alias="rainbow" fallback-src="https://github.githubassets.com/images/icons/emoji/unicode/1f308.png" style="box-sizing: border-box; display: inline-block; min-width: 1ch; font-family: &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;; font-size: 1em; font-weight: 400; line-height: 1; vertical-align: -0.075em; font-style: normal !important;">🌈</g-emoji><span> </span>우리팀의 약속</strong></h1><ul style="box-sizing: border-box; padding-left: 2em; margin-top: 0px; margin-bottom: 16px; color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><li style="box-sizing: border-box;">서로의 의견을 존중해 주기</li><li style="box-sizing: border-box; margin-top: 0.25em;">프로젝트가 어렵고 힘들어도 웃기</li><li style="box-sizing: border-box; margin-top: 0.25em;">주말에도 슬랙을 통한 활발한 의사소통</li><li style="box-sizing: border-box; margin-top: 0.25em;">함께 성장하며 서로가 서로의 멘토 되어주기</li></ul><hr style="box-sizing: content-box; height: 0.25em; overflow: hidden; margin: 24px 0px; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial; background-color: var(--color-border-default); border: 0px; padding: 0px; color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><h1 style="box-sizing: border-box; font-size: 2em; margin: 24px 0px 16px; font-weight: 600; line-height: 1.25; padding-bottom: 0.3em; border-bottom: 1px solid var(--color-border-muted); color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><a id="user-content-️-개발해야-할-기능-1" class="anchor" aria-hidden="true" href="https://github.com/A7-Lucky/NWRS/wiki#%EF%B8%8F-%EA%B0%9C%EB%B0%9C%ED%95%B4%EC%95%BC-%ED%95%A0-%EA%B8%B0%EB%8A%A5-1" style="box-sizing: border-box; background-color: transparent; color: var(--color-accent-fg); text-decoration: none; float: left; padding-right: 4px; margin-left: -20px; line-height: 1;"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a><strong style="box-sizing: border-box; font-weight: 600;"><g-emoji class="g-emoji" alias="hammer_and_wrench" fallback-src="https://github.githubassets.com/images/icons/emoji/unicode/1f6e0.png" style="box-sizing: border-box; display: inline-block; min-width: 1ch; font-family: &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;; font-size: 1em; font-weight: 400; line-height: 1; vertical-align: -0.075em; font-style: normal !important;">🛠️</g-emoji><span> </span>개발해야 할 기능</strong></h1><h2 style="box-sizing: border-box; margin-top: 24px; margin-bottom: 16px; font-size: 1.5em; font-weight: 600; line-height: 1.25; padding-bottom: 0.3em; border-bottom: 1px solid var(--color-border-muted); color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><a id="user-content--필수-기능-1" class="anchor" aria-hidden="true" href="https://github.com/A7-Lucky/NWRS/wiki#-%ED%95%84%EC%88%98-%EA%B8%B0%EB%8A%A5-1" style="box-sizing: border-box; background-color: transparent; color: var(--color-accent-fg); text-decoration: none; float: left; padding-right: 4px; margin-left: -20px; line-height: 1;"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a><strong style="box-sizing: border-box; font-weight: 600;"><g-emoji class="g-emoji" alias="bulb" fallback-src="https://github.githubassets.com/images/icons/emoji/unicode/1f4a1.png" style="box-sizing: border-box; display: inline-block; min-width: 1ch; font-family: &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;; font-size: 1em; font-weight: 400; line-height: 1; vertical-align: -0.075em; font-style: normal !important;">💡</g-emoji><span> </span>필수 기능</strong></h2><ol style="box-sizing: border-box; padding-left: 2em; margin-top: 0px; margin-bottom: 16px; color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><li style="box-sizing: border-box;">Django Rest Framework의 CBV(Class Base VIew) 를 활용해 구현해주세요</li><li style="box-sizing: border-box; margin-top: 0.25em;">Serializer의 검증/생성/직렬화 기능들을 활용해주세요</li><li style="box-sizing: border-box; margin-top: 0.25em;">하나의 github 레포지토리에서 기능별 혹은 개인별 브랜치를 사용해서 협업해주세요.</li><li style="box-sizing: border-box; margin-top: 0.25em;">django의 기본 user model을 사용하는 것이 아닌, custom user model을 생성하고 사용해주세요</li><li style="box-sizing: border-box; margin-top: 0.25em;">회원가입 / 로그인과 같은 회원 기능을 포함해주세요.</li><li style="box-sizing: border-box; margin-top: 0.25em;">게시판 등 CRUD 기능을 포함해주세요.</li><li style="box-sizing: border-box; margin-top: 0.25em;">모델링을 할 때 one-to-one와 many-to-many 기능을 활용해주세요</li><li style="box-sizing: border-box; margin-top: 0.25em;">콘텐츠는 팀에서 자유롭게 선정해주세요.</li><li style="box-sizing: border-box; margin-top: 0.25em;">특강으로 배우게 될 추천시스템(협업필터링)을 활용해주세요.<ol style="box-sizing: border-box; padding-left: 2em; margin-top: 0px; margin-bottom: 0px; list-style-type: lower-roman;"><li style="box-sizing: border-box;">크롤링한 데이터를 바탕으로 유사한 콘텐츠를 추천해주어야 합니다</li><li style="box-sizing: border-box; margin-top: 0.25em;">영화 추천 사이트를 만들어도 좋고, 유튜브 영상을 추천하는 사이트를 만드셔도 좋습니다.</li></ol></li></ol><h2 style="box-sizing: border-box; margin-top: 24px; margin-bottom: 16px; font-size: 1.5em; font-weight: 600; line-height: 1.25; padding-bottom: 0.3em; border-bottom: 1px solid var(--color-border-muted); color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><a id="user-content--추가-기능-1" class="anchor" aria-hidden="true" href="https://github.com/A7-Lucky/NWRS/wiki#-%EC%B6%94%EA%B0%80-%EA%B8%B0%EB%8A%A5-1" style="box-sizing: border-box; background-color: transparent; color: var(--color-accent-fg); text-decoration: none; float: left; padding-right: 4px; margin-left: -20px; line-height: 1;"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a><g-emoji class="g-emoji" alias="bulb" fallback-src="https://github.githubassets.com/images/icons/emoji/unicode/1f4a1.png" style="box-sizing: border-box; display: inline-block; min-width: 1ch; font-family: &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;; font-size: 1em; font-weight: 400; line-height: 1; vertical-align: -0.075em; font-style: normal !important;">💡</g-emoji><span> </span>추가 기능</h2><ol style="box-sizing: border-box; padding-left: 2em; margin-top: 0px; margin-bottom: 16px; color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><li style="box-sizing: border-box;">aws에 프로젝트 배포<ol style="box-sizing: border-box; padding-left: 2em; margin-top: 0px; margin-bottom: 0px; list-style-type: lower-roman;"><li style="box-sizing: border-box;">AWS EC2를 이용해 장고 프로젝트를 배포해 주세요</li></ol></li><li style="box-sizing: border-box; margin-top: 0.25em;">프론트엔드를 AWS S3로 배포하기</li><li style="box-sizing: border-box; margin-top: 0.25em;">도메인 구매 및 연동하기</li><li style="box-sizing: border-box; margin-top: 0.25em;">https 적용하기</li></ol><hr style="box-sizing: content-box; height: 0.25em; overflow: hidden; margin: 24px 0px; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial; background-color: var(--color-border-default); border: 0px; padding: 0px; color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><h1 style="box-sizing: border-box; font-size: 2em; margin: 24px 0px 16px; font-weight: 600; line-height: 1.25; padding-bottom: 0.3em; border-bottom: 1px solid var(--color-border-muted); color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><a id="user-content--와이어프레임-1" class="anchor" aria-hidden="true" href="https://github.com/A7-Lucky/NWRS/wiki#-%EC%99%80%EC%9D%B4%EC%96%B4%ED%94%84%EB%A0%88%EC%9E%84-1" style="box-sizing: border-box; background-color: transparent; color: var(--color-accent-fg); text-decoration: none; float: left; padding-right: 4px; margin-left: -20px; line-height: 1;"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a><strong style="box-sizing: border-box; font-weight: 600;"><g-emoji class="g-emoji" alias="clipboard" fallback-src="https://github.githubassets.com/images/icons/emoji/unicode/1f4cb.png" style="box-sizing: border-box; display: inline-block; min-width: 1ch; font-family: &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;; font-size: 1em; font-weight: 400; line-height: 1; vertical-align: -0.075em; font-style: normal !important;">📋</g-emoji></strong><span> </span>와이어프레임</h1><p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 16px; color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">[<a href="https://www.figma.com/files/recent?fuid=1157117649543888142" rel="nofollow" style="box-sizing: border-box; background-color: transparent; color: var(--color-accent-fg); text-decoration: none;">Recently viewed – Figma</a>](<a href="https://www.figma.com/files/recent?fuid=1157117649543888142" rel="nofollow" style="box-sizing: border-box; background-color: transparent; color: var(--color-accent-fg); text-decoration: none;">https://www.figma.com/files/recent?fuid=1157117649543888142</a>)</p><p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 16px; color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><a href="https://www.figma.com/file/bT7KVsFBaODQzTubsSoJGr/%EB%84%A4%EC%9D%B4%EB%B2%84%EC%9B%B9%ED%88%B0%EC%B6%94%EC%B2%9C%EC%8B%9C%EC%8A%A4%ED%85%9C?node-id=0%3A1" rel="nofollow" style="box-sizing: border-box; background-color: transparent; color: var(--color-accent-fg); text-decoration: none;">https://www.figma.com/file/bT7KVsFBaODQzTubsSoJGr/%EB%84%A4%EC%9D%B4%EB%B2%84%EC%9B%B9%ED%88%B0%EC%B6%94%EC%B2%9C%EC%8B%9C%EC%8A%A4%ED%85%9C?node-id=0%3A1</a></p><ul style="box-sizing: border-box; padding-left: 2em; margin-top: 0px; margin-bottom: 16px; color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><li style="box-sizing: border-box;"><p style="box-sizing: border-box; margin-top: 16px; margin-bottom: 16px;">네이버 웹툰 추천 시스템 구성도</p><p style="box-sizing: border-box; margin-top: 16px; margin-bottom: 16px;"><img src="https://camo.githubusercontent.com/fc52ff4dd72d0749266eb33a0d88dbee6cbb96d11c90f98edc6bdf6da48b0c99/68747470733a2f2f73332d75732d776573742d322e616d617a6f6e6177732e636f6d2f7365637572652e6e6f74696f6e2d7374617469632e636f6d2f62313837393139322d663462662d343036332d616233382d3733366537306139393661622f556e7469746c65642e706e67" alt="Untitled" data-canonical-src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b1879192-f4bf-4063-ab38-736e70a996ab/Untitled.png" style="box-sizing: content-box; border-style: none; max-width: 100%; background-color: var(--color-canvas-default);"></p><p style="box-sizing: border-box; margin-top: 16px; margin-bottom: 16px;">login</p><p style="box-sizing: border-box; margin-top: 16px; margin-bottom: 16px;"><img src="https://camo.githubusercontent.com/7fde3a18e8b5531114736d6c466be368efe192b907a5f460f6b208a3309740c0/68747470733a2f2f73332d75732d776573742d322e616d617a6f6e6177732e636f6d2f7365637572652e6e6f74696f6e2d7374617469632e636f6d2f61353032373966342d653361322d343536632d383462392d6165653639646461656632382f556e7469746c65642e706e67" alt="Untitled" data-canonical-src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a50279f4-e3a2-456c-84b9-aee69ddaef28/Untitled.png" style="box-sizing: content-box; border-style: none; max-width: 100%; background-color: var(--color-canvas-default);"></p><p style="box-sizing: border-box; margin-top: 16px; margin-bottom: 16px;">main</p><p style="box-sizing: border-box; margin-top: 16px; margin-bottom: 16px;"><img src="https://camo.githubusercontent.com/cc7f2ebf7378273b64d759f05207c20282a6b489fe9ffd4e954999807b1398a0/68747470733a2f2f73332d75732d776573742d322e616d617a6f6e6177732e636f6d2f7365637572652e6e6f74696f6e2d7374617469632e636f6d2f36656236316166662d336436362d343636392d613231322d6663663739616461386437632f556e7469746c65642e706e67" alt="Untitled" data-canonical-src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/6eb61aff-3d66-4669-a212-fcf79ada8d7c/Untitled.png" style="box-sizing: content-box; border-style: none; max-width: 100%; background-color: var(--color-canvas-default);"></p><p style="box-sizing: border-box; margin-top: 16px; margin-bottom: 16px;">signup</p><p style="box-sizing: border-box; margin-top: 16px; margin-bottom: 16px;"><img src="https://camo.githubusercontent.com/3170e0c2e31899ed32f726609e6a37f47f1625a50cfdc29ff525a69d432a4a48/68747470733a2f2f73332d75732d776573742d322e616d617a6f6e6177732e636f6d2f7365637572652e6e6f74696f6e2d7374617469632e636f6d2f61306263376636662d336131642d343931372d623462662d6665323134633061643964642f556e7469746c65642e706e67" alt="Untitled" data-canonical-src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a0bc7f6f-3a1d-4917-b4bf-fe214c0ad9dd/Untitled.png" style="box-sizing: content-box; border-style: none; max-width: 100%; background-color: var(--color-canvas-default);"></p><p style="box-sizing: border-box; margin-top: 16px; margin-bottom: 16px;">detail</p><p style="box-sizing: border-box; margin-top: 16px; margin-bottom: 16px;"><img src="https://camo.githubusercontent.com/124714bb003c57564478b14f7aec8fc0b6697e475366feba04f42501acb1cb8b/68747470733a2f2f73332d75732d776573742d322e616d617a6f6e6177732e636f6d2f7365637572652e6e6f74696f6e2d7374617469632e636f6d2f38623738366665332d333865392d343433312d393866662d3334663538386336373031332f556e7469746c65642e706e67" alt="Untitled" data-canonical-src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/8b786fe3-38e9-4431-98ff-34f588c67013/Untitled.png" style="box-sizing: content-box; border-style: none; max-width: 100%; background-color: var(--color-canvas-default);"></p><p style="box-sizing: border-box; margin-top: 16px; margin-bottom: 16px;">mypage</p><p style="box-sizing: border-box; margin-top: 16px; margin-bottom: 16px;"><img src="https://camo.githubusercontent.com/2e7a7a3c868db9ff8e7271a846bd0d240b7b81ea2444550b629421e71466ef15/68747470733a2f2f73332d75732d776573742d322e616d617a6f6e6177732e636f6d2f7365637572652e6e6f74696f6e2d7374617469632e636f6d2f62336337343339302d303737612d343237382d383833352d3636366433383835303831632f556e7469746c65642e706e67" alt="Untitled" data-canonical-src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b3c74390-077a-4278-8835-666d3885081c/Untitled.png" style="box-sizing: content-box; border-style: none; max-width: 100%; background-color: var(--color-canvas-default);"></p><p style="box-sizing: border-box; margin-top: 16px; margin-bottom: 16px;">modify</p><p style="box-sizing: border-box; margin-top: 16px; margin-bottom: 16px;"><img src="https://camo.githubusercontent.com/2f2c37d0a7ff6cbdea81baf8ed6a4d3453a587a151e7039f453a5942515d9134/68747470733a2f2f73332d75732d776573742d322e616d617a6f6e6177732e636f6d2f7365637572652e6e6f74696f6e2d7374617469632e636f6d2f65346236386362662d346139342d346139332d393038662d3538396366383338353032302f556e7469746c65642e706e67" alt="Untitled" data-canonical-src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/e4b68cbf-4a94-4a93-908f-589cf8385020/Untitled.png" style="box-sizing: content-box; border-style: none; max-width: 100%; background-color: var(--color-canvas-default);"></p><p style="box-sizing: border-box; margin-top: 16px; margin-bottom: 16px;">review list</p></li></ul><hr style="box-sizing: content-box; height: 0.25em; overflow: hidden; margin: 24px 0px; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial; background-color: var(--color-border-default); border: 0px; padding: 0px; color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><h1 style="box-sizing: border-box; font-size: 2em; margin: 24px 0px 16px; font-weight: 600; line-height: 1.25; padding-bottom: 0.3em; border-bottom: 1px solid var(--color-border-muted); color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><a id="user-content--컨벤션-1" class="anchor" aria-hidden="true" href="https://github.com/A7-Lucky/NWRS/wiki#-%EC%BB%A8%EB%B2%A4%EC%85%98-1" style="box-sizing: border-box; background-color: transparent; color: var(--color-accent-fg); text-decoration: none; float: left; padding-right: 4px; margin-left: -20px; line-height: 1;"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a><strong style="box-sizing: border-box; font-weight: 600;"><g-emoji class="g-emoji" alias="star" fallback-src="https://github.githubassets.com/images/icons/emoji/unicode/2b50.png" style="box-sizing: border-box; display: inline-block; min-width: 1ch; font-family: &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;; font-size: 1em; font-weight: 400; line-height: 1; vertical-align: -0.075em; font-style: normal !important;">⭐</g-emoji><span> </span>컨벤션</strong></h1><h2 style="box-sizing: border-box; margin-top: 24px; margin-bottom: 16px; font-size: 1.5em; font-weight: 600; line-height: 1.25; padding-bottom: 0.3em; border-bottom: 1px solid var(--color-border-muted); color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><a id="user-content-branch-1" class="anchor" aria-hidden="true" href="https://github.com/A7-Lucky/NWRS/wiki#branch-1" style="box-sizing: border-box; background-color: transparent; color: var(--color-accent-fg); text-decoration: none; float: left; padding-right: 4px; margin-left: -20px; line-height: 1;"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a><g-emoji class="g-emoji" alias="four_leaf_clover" fallback-src="https://github.githubassets.com/images/icons/emoji/unicode/1f340.png" style="box-sizing: border-box; display: inline-block; min-width: 1ch; font-family: &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;; font-size: 1em; font-weight: 400; line-height: 1; vertical-align: -0.075em; font-style: normal !important;">🍀</g-emoji>Branch</h2><ul style="box-sizing: border-box; padding-left: 2em; margin-top: 0px; margin-bottom: 16px; color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><li style="box-sizing: border-box;"><p style="box-sizing: border-box; margin-top: 16px; margin-bottom: 16px;">user</p></li><li style="box-sizing: border-box; margin-top: 0.25em;"><p style="box-sizing: border-box; margin-top: 16px; margin-bottom: 16px;"><strong style="box-sizing: border-box; font-weight: 600;">review</strong></p></li><li style="box-sizing: border-box; margin-top: 0.25em;"><p style="box-sizing: border-box; margin-top: 16px; margin-bottom: 16px;"><strong style="box-sizing: border-box; font-weight: 600;">webtoon</strong></p></li><li style="box-sizing: border-box; margin-top: 0.25em;"><p style="box-sizing: border-box; margin-top: 16px; margin-bottom: 16px;"><strong style="box-sizing: border-box; font-weight: 600;">recommend</strong></p></li><li style="box-sizing: border-box; margin-top: 0.25em;"><p style="box-sizing: border-box; margin-top: 16px; margin-bottom: 16px;">프론트엔드</p><ul style="box-sizing: border-box; padding-left: 2em; margin-top: 0px; margin-bottom: 0px;"><li style="box-sizing: border-box;">브랜치 (app 별로)</li></ul></li><li style="box-sizing: border-box; margin-top: 0.25em;"><p style="box-sizing: border-box; margin-top: 16px; margin-bottom: 16px;">백엔드</p><ul style="box-sizing: border-box; padding-left: 2em; margin-top: 0px; margin-bottom: 0px;"><li style="box-sizing: border-box;">브랜치 (app 별로)</li></ul></li></ul><h2 style="box-sizing: border-box; margin-top: 24px; margin-bottom: 16px; font-size: 1.5em; font-weight: 600; line-height: 1.25; padding-bottom: 0.3em; border-bottom: 1px solid var(--color-border-muted); color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><a id="user-content-commit-message-1" class="anchor" aria-hidden="true" href="https://github.com/A7-Lucky/NWRS/wiki#commit-message-1" style="box-sizing: border-box; background-color: transparent; color: var(--color-accent-fg); text-decoration: none; float: left; padding-right: 4px; margin-left: -20px; line-height: 1;"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a><g-emoji class="g-emoji" alias="four_leaf_clover" fallback-src="https://github.githubassets.com/images/icons/emoji/unicode/1f340.png" style="box-sizing: border-box; display: inline-block; min-width: 1ch; font-family: &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;; font-size: 1em; font-weight: 400; line-height: 1; vertical-align: -0.075em; font-style: normal !important;">🍀</g-emoji>Commit Message</h2><p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 16px; color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">`Commit Type</p><ul style="box-sizing: border-box; padding-left: 2em; margin-top: 0px; margin-bottom: 16px; color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><li style="box-sizing: border-box;">Add : 새로운 파일 추가</li><li style="box-sizing: border-box; margin-top: 0.25em;">Feat : 새로운 기능 추가/수정/삭제</li><li style="box-sizing: border-box; margin-top: 0.25em;">Fix : 버그 수정</li><li style="box-sizing: border-box; margin-top: 0.25em;">Update : 기존 기능 추가/수정/삭제</li><li style="box-sizing: border-box; margin-top: 0.25em;">Comment : 주석 관련</li><li style="box-sizing: border-box; margin-top: 0.25em;">Docs : 문서 수정</li><li style="box-sizing: border-box; margin-top: 0.25em;">Design : CSS 등 사용자 UI 디자인 변경</li><li style="box-sizing: border-box; margin-top: 0.25em;">Style: 코드에 영향을 주지 않는 변경사항 / 코드 포맷 변경, 새미 콜론 누락, 코드 수정이 없는 경우</li><li style="box-sizing: border-box; margin-top: 0.25em;">Refactor: 코드 리팩토링</li><li style="box-sizing: border-box; margin-top: 0.25em;">Rename : 파일 혹은 폴더명을 수정하거나 옮기는 작업만인 경우</li><li style="box-sizing: border-box; margin-top: 0.25em;">Remove : 파일을 삭제하는 작업만 수행한 경우`</li></ul><p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 16px; color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">`Subject</p><ul style="box-sizing: border-box; padding-left: 2em; margin-top: 0px; margin-bottom: 16px; color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><li style="box-sizing: border-box;">50자를 넘기지 않고, 커밋 타입을 준수함.</li></ul><p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 16px; color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Body</p><ul style="box-sizing: border-box; padding-left: 2em; margin-top: 0px; margin-bottom: 16px; color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><li style="box-sizing: border-box;">72자를 넘기지 않고, 모든 커밋에 본문 내용을 작성할 필요는 없음.`</li></ul><p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 16px; color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">[<a href="https://m.blog.naver.com/PostView.naver?isHttpsRedirect=true&amp;blogId=skykbc&amp;logNo=222016405016" rel="nofollow" style="box-sizing: border-box; background-color: transparent; color: var(--color-accent-fg); text-decoration: none;">Git Commit Message : 네이버 블로그 (naver.com)</a>](<a href="https://m.blog.naver.com/PostView.naver?isHttpsRedirect=true&amp;blogId=skykbc&amp;logNo=222016405016" rel="nofollow" style="box-sizing: border-box; background-color: transparent; color: var(--color-accent-fg); text-decoration: none;">https://m.blog.naver.com/PostView.naver?isHttpsRedirect=true&amp;blogId=skykbc&amp;logNo=222016405016</a>)</p><h2 style="box-sizing: border-box; margin-top: 24px; margin-bottom: 16px; font-size: 1.5em; font-weight: 600; line-height: 1.25; padding-bottom: 0.3em; border-bottom: 1px solid var(--color-border-muted); color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><a id="user-content-pull-request-1" class="anchor" aria-hidden="true" href="https://github.com/A7-Lucky/NWRS/wiki#pull-request-1" style="box-sizing: border-box; background-color: transparent; color: var(--color-accent-fg); text-decoration: none; float: left; padding-right: 4px; margin-left: -20px; line-height: 1;"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a><g-emoji class="g-emoji" alias="four_leaf_clover" fallback-src="https://github.githubassets.com/images/icons/emoji/unicode/1f340.png" style="box-sizing: border-box; display: inline-block; min-width: 1ch; font-family: &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;; font-size: 1em; font-weight: 400; line-height: 1; vertical-align: -0.075em; font-style: normal !important;">🍀</g-emoji><strong style="box-sizing: border-box; font-weight: 600;">Pull Request</strong></h2><h3 style="box-sizing: border-box; margin-top: 24px; margin-bottom: 16px; font-size: 1.25em; font-weight: 600; line-height: 1.25; color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><a id="user-content-pr-타입하나-이상의-pr-타입-선택-1" class="anchor" aria-hidden="true" href="https://github.com/A7-Lucky/NWRS/wiki#pr-%ED%83%80%EC%9E%85%ED%95%98%EB%82%98-%EC%9D%B4%EC%83%81%EC%9D%98-pr-%ED%83%80%EC%9E%85-%EC%84%A0%ED%83%9D-1" style="box-sizing: border-box; background-color: transparent; color: var(--color-accent-fg); text-decoration: none; float: left; padding-right: 4px; margin-left: -20px; line-height: 1;"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>PR 타입(하나 이상의 PR 타입 선택)</h3><ul class="contains-task-list" style="box-sizing: border-box; padding-left: 2em; margin-top: 0px; margin-bottom: 16px; position: relative; list-style-type: none; color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><li class="task-list-item" style="box-sizing: border-box; list-style-type: none;"><input type="checkbox" id="" disabled="" class="task-list-item-checkbox" style="box-sizing: border-box; font: inherit; margin: 0px 0.2em 0.25em -1.6em; overflow: visible; padding: 0px; vertical-align: middle;"><span> </span>디자인 변경</li><li class="task-list-item" style="box-sizing: border-box; list-style-type: none; margin-top: 4px;"><input type="checkbox" id="" disabled="" class="task-list-item-checkbox" style="box-sizing: border-box; font: inherit; margin: 0px 0.2em 0.25em -1.6em; overflow: visible; padding: 0px; vertical-align: middle;"><span> </span>기능 추가</li><li class="task-list-item" style="box-sizing: border-box; list-style-type: none; margin-top: 4px;"><input type="checkbox" id="" disabled="" class="task-list-item-checkbox" style="box-sizing: border-box; font: inherit; margin: 0px 0.2em 0.25em -1.6em; overflow: visible; padding: 0px; vertical-align: middle;"><span> </span>기능 삭제</li><li class="task-list-item" style="box-sizing: border-box; list-style-type: none; margin-top: 4px;"><input type="checkbox" id="" disabled="" class="task-list-item-checkbox" style="box-sizing: border-box; font: inherit; margin: 0px 0.2em 0.25em -1.6em; overflow: visible; padding: 0px; vertical-align: middle;"><span> </span>버그 수정</li><li class="task-list-item" style="box-sizing: border-box; list-style-type: none; margin-top: 4px;"><input type="checkbox" id="" disabled="" class="task-list-item-checkbox" style="box-sizing: border-box; font: inherit; margin: 0px 0.2em 0.25em -1.6em; overflow: visible; padding: 0px; vertical-align: middle;"><span> </span>의존성, 환경 변수, 빌드 관련 코드 업데이트</li></ul><h3 style="box-sizing: border-box; margin-top: 24px; margin-bottom: 16px; font-size: 1.25em; font-weight: 600; line-height: 1.25; color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><a id="user-content-반영-브랜치-1" class="anchor" aria-hidden="true" href="https://github.com/A7-Lucky/NWRS/wiki#%EB%B0%98%EC%98%81-%EB%B8%8C%EB%9E%9C%EC%B9%98-1" style="box-sizing: border-box; background-color: transparent; color: var(--color-accent-fg); text-decoration: none; float: left; padding-right: 4px; margin-left: -20px; line-height: 1;"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>반영 브랜치</h3><ul style="box-sizing: border-box; padding-left: 2em; margin-top: 0px; margin-bottom: 16px; color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><li style="box-sizing: border-box;">작업 브랜치 -&gt; PR 요청 브랜치</li></ul><h3 style="box-sizing: border-box; margin-top: 24px; margin-bottom: 16px; font-size: 1.25em; font-weight: 600; line-height: 1.25; color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><a id="user-content-변경-사항-1" class="anchor" aria-hidden="true" href="https://github.com/A7-Lucky/NWRS/wiki#%EB%B3%80%EA%B2%BD-%EC%82%AC%ED%95%AD-1" style="box-sizing: border-box; background-color: transparent; color: var(--color-accent-fg); text-decoration: none; float: left; padding-right: 4px; margin-left: -20px; line-height: 1;"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>변경 사항</h3><ul style="box-sizing: border-box; padding-left: 2em; margin-top: 0px; margin-bottom: 16px; color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><li style="box-sizing: border-box;">변경사항 상세 설명</li></ul><h3 style="box-sizing: border-box; margin-top: 24px; margin-bottom: 16px; font-size: 1.25em; font-weight: 600; line-height: 1.25; color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><a id="user-content-테스트-결과-1" class="anchor" aria-hidden="true" href="https://github.com/A7-Lucky/NWRS/wiki#%ED%85%8C%EC%8A%A4%ED%8A%B8-%EA%B2%B0%EA%B3%BC-1" style="box-sizing: border-box; background-color: transparent; color: var(--color-accent-fg); text-decoration: none; float: left; padding-right: 4px; margin-left: -20px; line-height: 1;"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>테스트 결과</h3><ul style="box-sizing: border-box; padding-left: 2em; margin-top: 0px; margin-bottom: 16px; color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><li style="box-sizing: border-box;"><p style="box-sizing: border-box; margin-top: 16px; margin-bottom: 16px;">사진 설명</p><div class="snippet-clipboard-content notranslate position-relative overflow-auto" style="box-sizing: border-box; position: relative !important; overflow: auto !important;"><pre class="notranslate" style="box-sizing: border-box; font-family: ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace; font-size: 13.6px; margin-top: 0px; margin-bottom: 16px; overflow-wrap: normal; padding: 16px; overflow: auto; line-height: 1.45; background-color: var(--color-canvas-subtle); border-radius: 6px;"><code style="box-sizing: border-box; font-family: ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace; font-size: 13.6px; padding: 0px; margin: 0px; background: transparent; border-radius: 6px; word-break: normal; white-space: pre; border: 0px; display: inline; overflow: visible; line-height: inherit; overflow-wrap: normal;">(사진 업로드)
-</code></pre></div></li></ul><hr style="box-sizing: content-box; height: 0.25em; overflow: hidden; margin: 24px 0px; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial; background-color: var(--color-border-default); border: 0px; padding: 0px; color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><h1 style="box-sizing: border-box; font-size: 2em; margin: 24px 0px 16px; font-weight: 600; line-height: 1.25; padding-bottom: 0.3em; border-bottom: 1px solid var(--color-border-muted); color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><a id="user-content--erd-1" class="anchor" aria-hidden="true" href="https://github.com/A7-Lucky/NWRS/wiki#-erd-1" style="box-sizing: border-box; background-color: transparent; color: var(--color-accent-fg); text-decoration: none; float: left; padding-right: 4px; margin-left: -20px; line-height: 1;"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a><strong style="box-sizing: border-box; font-weight: 600;"><code style="box-sizing: border-box; font-family: ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace; font-size: inherit; padding: 0px 0.2em; margin: 0px; background-color: var(--color-neutral-muted); border-radius: 6px;">📋 ERD</code></strong></h1><p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 16px; color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><code style="box-sizing: border-box; font-family: ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace; font-size: 13.6px; padding: 0.2em 0.4em; margin: 0px; background-color: var(--color-neutral-muted); border-radius: 6px;">erdcloud - [**링</code>크**](<a href="https://erdcloud.com/d/GD9yyicQEbrN3TTcf" rel="nofollow" style="box-sizing: border-box; background-color: transparent; color: var(--color-accent-fg); text-decoration: none;">https://erdcloud.com/d/GD9yyicQEbrN3TTcf</a>)</p><p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 16px; color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><img src="https://camo.githubusercontent.com/cf1915044252337adc97c2faa4525fe2972dcbbe702391b3253a91c0b3767803/68747470733a2f2f73332d75732d776573742d322e616d617a6f6e6177732e636f6d2f7365637572652e6e6f74696f6e2d7374617469632e636f6d2f39653239393536372d373937312d343265622d613036662d6335616131393330313833382f4e5752535f2831292e706e67" alt="NWRS (1).png" data-canonical-src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/9e299567-7971-42eb-a06f-c5aa19301838/NWRS_(1).png" style="box-sizing: content-box; border-style: none; max-width: 100%; background-color: var(--color-canvas-default);"></p><hr style="box-sizing: content-box; height: 0.25em; overflow: hidden; margin: 24px 0px; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial; background-color: var(--color-border-default); border: 0px; padding: 0px; color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><h1 style="box-sizing: border-box; font-size: 2em; margin: 24px 0px 16px; font-weight: 600; line-height: 1.25; padding-bottom: 0.3em; border-bottom: 1px solid var(--color-border-muted); color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><a id="user-content-️api-개발-1" class="anchor" aria-hidden="true" href="https://github.com/A7-Lucky/NWRS/wiki#%EF%B8%8Fapi-%EA%B0%9C%EB%B0%9C-1" style="box-sizing: border-box; background-color: transparent; color: var(--color-accent-fg); text-decoration: none; float: left; padding-right: 4px; margin-left: -20px; line-height: 1;"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a><g-emoji class="g-emoji" alias="heart" fallback-src="https://github.githubassets.com/images/icons/emoji/unicode/2764.png" style="box-sizing: border-box; display: inline-block; min-width: 1ch; font-family: &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;; font-size: 1em; font-weight: 400; line-height: 1; vertical-align: -0.075em; font-style: normal !important;">❤️</g-emoji>API 개발</h1><p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 16px; color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">[<a href="https://www.notion.so/ffa36c02f2b54bd691fcae6c91927c9f" rel="nofollow" style="box-sizing: border-box; background-color: transparent; color: var(--color-accent-fg); text-decoration: none;">API</a>](<a href="https://www.notion.so/ffa36c02f2b54bd691fcae6c91927c9f" rel="nofollow" style="box-sizing: border-box; background-color: transparent; color: var(--color-accent-fg); text-decoration: none;">https://www.notion.so/ffa36c02f2b54bd691fcae6c91927c9f</a>)</p><h1 style="box-sizing: border-box; font-size: 2em; margin: 24px 0px 16px; font-weight: 600; line-height: 1.25; padding-bottom: 0.3em; border-bottom: 1px solid var(--color-border-muted); color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><a id="user-content-개발-일정-1" class="anchor" aria-hidden="true" href="https://github.com/A7-Lucky/NWRS/wiki#%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A0%95-1" style="box-sizing: border-box; background-color: transparent; color: var(--color-accent-fg); text-decoration: none; float: left; padding-right: 4px; margin-left: -20px; line-height: 1;"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>개발 일정</h1><p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 16px; color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">(여기에 실시간으로 업데이트 해주면 됩니다)</p><p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 0px !important; color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">[<a href="https://www.notion.so/cc0906c5e0c64b4da9eac82004ab34c6" rel="nofollow" style="box-sizing: border-box; background-color: transparent; color: var(--color-accent-fg); text-decoration: none;">제목 없음</a>](<a href="https://www.notion.so/cc0906c5e0c64b4da9eac82004ab34c6" rel="nofollow" style="box-sizing: border-box; background-color: transparent; color: var(--color-accent-fg); text-decoration: none;">https://www.notion.so/cc0906c5e0c64b4da9eac82004ab34c6</a>)</p><!--EndFragment-->
+
+<hr>
+<h1><strong>😎 팀원별 역할</strong></h1>
+<ul>
+<li>백엔드 : 조인걸, 김재원</li>
+<li>프론트엔드 : 이현재</li>
+<li>AI : 김규현, 천승현</li>
+</ul>
+<hr>
+<h1><strong>🌈 우리팀의 약속</strong></h1>
+<ul>
+<li>서로의 의견을 존중해 주기</li>
+<li>프로젝트가 어렵고 힘들어도 웃기</li>
+<li>주말에도 슬랙을 통한 활발한 의사소통</li>
+<li>함께 성장하며 서로가 서로의 멘토 되어주기</li>
+</ul>
+<hr>
+<h1><strong>🛠️ 개발해야 할 기능</strong></h1>
+<h2><strong>💡 필수 기능</strong></h2>
+<ol>
+<li>Django Rest Framework의 CBV(Class Base VIew) 를 활용해 구현해주세요</li>
+<li>Serializer의 검증/생성/직렬화 기능들을 활용해주세요</li>
+<li>하나의 github 레포지토리에서 기능별 혹은 개인별 브랜치를 사용해서 협업해주세요.</li>
+<li>django의 기본 user model을 사용하는 것이 아닌, custom user model을 생성하고 사용해주세요</li>
+<li>회원가입 / 로그인과 같은 회원 기능을 포함해주세요.</li>
+<li>게시판 등 CRUD 기능을 포함해주세요.</li>
+<li>모델링을 할 때 one-to-one와 many-to-many 기능을 활용해주세요</li>
+<li>콘텐츠는 팀에서 자유롭게 선정해주세요.</li>
+<li>특강으로 배우게 될 추천시스템(협업필터링)을 활용해주세요.
+<ol>
+<li>크롤링한 데이터를 바탕으로 유사한 콘텐츠를 추천해주어야 합니다</li>
+<li>영화 추천 사이트를 만들어도 좋고, 유튜브 영상을 추천하는 사이트를 만드셔도 좋습니다.</li>
+</ol>
+</li>
+</ol>
+<h2>💡 추가 기능</h2>
+<ol>
+<li>aws에 프로젝트 배포
+<ol>
+<li>AWS EC2를 이용해 장고 프로젝트를 배포해 주세요</li>
+</ol>
+</li>
+<li>프론트엔드를 AWS S3로 배포하기</li>
+<li>도메인 구매 및 연동하기</li>
+<li>https 적용하기</li>
+</ol>
+<hr>
+<h1><strong>📋</strong> 와이어프레임</h1>
+<p><a href="https://www.figma.com/files/recent?fuid=1157117649543888142">Recently viewed – Figma</a></p>
+<p><a href="https://www.figma.com/file/bT7KVsFBaODQzTubsSoJGr/%EB%84%A4%EC%9D%B4%EB%B2%84%EC%9B%B9%ED%88%B0%EC%B6%94%EC%B2%9C%EC%8B%9C%EC%8A%A4%ED%85%9C?node-id=0%3A1"><a href="https://www.figma.com/file/bT7KVsFBaODQzTubsSoJGr/%EB%84%A4%EC%9D%B4%EB%B2%84%EC%9B%B9%ED%88%B0%EC%B6%94%EC%B2%9C%EC%8B%9C%EC%8A%A4%ED%85%9C?node-id=0%3A1">https://www.figma.com/file/bT7KVsFBaODQzTubsSoJGr/네이버웹툰추천시스템?node-id=0%3A1</a></a></p>
+<ul>
+<li>
+<p>네이버 웹툰 추천 시스템 구성도</p>
+<p><img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b1879192-f4bf-4063-ab38-736e70a996ab/Untitled.png" alt="Untitled"></p>
+<p>login</p>
+<p><img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a50279f4-e3a2-456c-84b9-aee69ddaef28/Untitled.png" alt="Untitled"></p>
+<p>main</p>
+<p><img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/6eb61aff-3d66-4669-a212-fcf79ada8d7c/Untitled.png" alt="Untitled"></p>
+<p>signup</p>
+<p><img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a0bc7f6f-3a1d-4917-b4bf-fe214c0ad9dd/Untitled.png" alt="Untitled"></p>
+<p>detail</p>
+<p><img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/8b786fe3-38e9-4431-98ff-34f588c67013/Untitled.png" alt="Untitled"></p>
+<p>mypage</p>
+<p><img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b3c74390-077a-4278-8835-666d3885081c/Untitled.png" alt="Untitled"></p>
+<p>modify</p>
+<p><img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/e4b68cbf-4a94-4a93-908f-589cf8385020/Untitled.png" alt="Untitled"></p>
+<p>review list</p>
+</li>
+</ul>
+<hr>
+<h1><strong>⭐ 컨벤션</strong></h1>
+<h2>🍀Branch</h2>
+<ul>
+<li>
+<p>user</p>
+</li>
+<li>
+<p><strong>review</strong></p>
+</li>
+<li>
+<p><strong>webtoon</strong></p>
+</li>
+<li>
+<p><strong>recommend</strong></p>
+</li>
+<li>
+<p>프론트엔드</p>
+<ul>
+<li>브랜치 (app 별로)</li>
+</ul>
+</li>
+<li>
+<p>백엔드</p>
+<ul>
+<li>브랜치 (app 별로)</li>
+</ul>
+</li>
+</ul>
+<h2>🍀Commit Message</h2>
+<p>`Commit Type</p>
+<ul>
+<li>Add : 새로운 파일 추가</li>
+<li>Feat : 새로운 기능 추가/수정/삭제</li>
+<li>Fix : 버그 수정</li>
+<li>Update : 기존 기능 추가/수정/삭제</li>
+<li>Comment : 주석 관련</li>
+<li>Docs : 문서 수정</li>
+<li>Design : CSS 등 사용자 UI 디자인 변경</li>
+<li>Style: 코드에 영향을 주지 않는 변경사항 /  코드 포맷 변경, 새미 콜론 누락, 코드 수정이 없는 경우</li>
+<li>Refactor: 코드 리팩토링</li>
+<li>Rename : 파일 혹은 폴더명을 수정하거나 옮기는 작업만인 경우</li>
+<li>Remove : 파일을 삭제하는 작업만 수행한 경우`</li>
+</ul>
+<p>`Subject</p>
+<ul>
+<li>50자를 넘기지 않고, 커밋 타입을 준수함.</li>
+</ul>
+<p>Body</p>
+<ul>
+<li>72자를 넘기지 않고, 모든 커밋에 본문 내용을 작성할 필요는 없음.`</li>
+</ul>
+<p><a href="https://m.blog.naver.com/PostView.naver?isHttpsRedirect=true&amp;blogId=skykbc&amp;logNo=222016405016">Git Commit Message : 네이버 블로그 (naver.com)</a></p>
+<h2>🍀<strong>Pull Request</strong></h2>
+<h3>PR 타입(하나 이상의 PR 타입 선택)</h3>
+<ul>
+<li>[ ]  디자인 변경</li>
+<li>[ ]  기능 추가</li>
+<li>[ ]  기능 삭제</li>
+<li>[ ]  버그 수정</li>
+<li>[ ]  의존성, 환경 변수, 빌드 관련 코드 업데이트</li>
+</ul>
+<h3>반영 브랜치</h3>
+<ul>
+<li>작업 브랜치 -&gt; PR 요청 브랜치</li>
+</ul>
+<h3>변경 사항</h3>
+<ul>
+<li>변경사항 상세 설명</li>
+</ul>
+<h3>테스트 결과</h3>
+<ul>
+<li>
+<p>사진 설명</p>
+<pre><code>(사진 업로드)
+</code></pre>
+</li>
+</ul>
+<hr>
+<h1><strong><code>📋 ERD</code></strong></h1>
+<p><code>erdcloud - [**링</code>크**](<a href="https://erdcloud.com/d/GD9yyicQEbrN3TTcf">https://erdcloud.com/d/GD9yyicQEbrN3TTcf</a>)</p>
+<p><img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/9e299567-7971-42eb-a06f-c5aa19301838/NWRS_(1).png" alt="NWRS (1).png"></p>
+<hr>
+<h1>❤️API 개발</h1>
+<p><a href="https://www.notion.so/ffa36c02f2b54bd691fcae6c91927c9f">API</a></p>
+<h1>개발 일정</h1>
+<p>(여기에 실시간으로 업데이트 해주면 됩니다)</p>
+<p><a href="https://www.notion.so/cc0906c5e0c64b4da9eac82004ab34c6">제목 없음</a></p>
+<!--EndFragment-->
 </body>
-</html>A7-Lucky🍀
-프로젝트 주제
+</html>발제 내용 : [[[221102] 내배캠 AI 3회차 발제 - 추천 시스템 프로젝트 발제 (notion.so)](https://www.notion.so/221102-AI-3-e5dc3a4b38e7475b9e706f7a78705103)](https://www.notion.so/221102-AI-3-e5dc3a4b38e7475b9e706f7a78705103)
+
+# 프로젝트 주제
+
 DRF(Django Rest Framework), ML(Machine Learning)을 활용한 네이버 웹툰 추천 시스템
 
-팀원 소개
-직책	이름	이메일
-팀장	김규현	[kkh2742@gmail.com](mailto:kkh2742@gmail.com)
-팀원	천승현	[cjstmdgusqw@gmail.com](mailto:cjstmdgusqw@gmail.com)
-팀원	이현재	[hyunjae0723@gmail.com](mailto:hyunjae0723@gmail.com)
-팀원	김재원	[jaewoniik94@gmail.com](mailto:jaewoniik94@gmail.com)
-팀원	조인걸	[whdlsrjf91@naver.com](mailto:whdlsrjf91@naver.com)
-😎 팀원별 역할
-백엔드 : 조인걸, 김재원
-프론트엔드 : 이현재
-AI : 김규현, 천승현
-🌈 우리팀의 약속
-서로의 의견을 존중해 주기
-프로젝트가 어렵고 힘들어도 웃기
-주말에도 슬랙을 통한 활발한 의사소통
-함께 성장하며 서로가 서로의 멘토 되어주기
-🛠️ 개발해야 할 기능
-💡 필수 기능
-Django Rest Framework의 CBV(Class Base VIew) 를 활용해 구현해주세요
-Serializer의 검증/생성/직렬화 기능들을 활용해주세요
-하나의 github 레포지토리에서 기능별 혹은 개인별 브랜치를 사용해서 협업해주세요.
-django의 기본 user model을 사용하는 것이 아닌, custom user model을 생성하고 사용해주세요
-회원가입 / 로그인과 같은 회원 기능을 포함해주세요.
-게시판 등 CRUD 기능을 포함해주세요.
-모델링을 할 때 one-to-one와 many-to-many 기능을 활용해주세요
-콘텐츠는 팀에서 자유롭게 선정해주세요.
-특강으로 배우게 될 추천시스템(협업필터링)을 활용해주세요.
-크롤링한 데이터를 바탕으로 유사한 콘텐츠를 추천해주어야 합니다
-영화 추천 사이트를 만들어도 좋고, 유튜브 영상을 추천하는 사이트를 만드셔도 좋습니다.
-💡 추가 기능
-aws에 프로젝트 배포
-AWS EC2를 이용해 장고 프로젝트를 배포해 주세요
-프론트엔드를 AWS S3로 배포하기
-도메인 구매 및 연동하기
-https 적용하기
-📋 와이어프레임
-[Recently viewed – Figma](https://www.figma.com/files/recent?fuid=1157117649543888142)
+---
 
-[https://www.figma.com/file/bT7KVsFBaODQzTubsSoJGr/네이버웹툰추천시스템?node-id=0%3A1](https://www.figma.com/file/bT7KVsFBaODQzTubsSoJGr/%EB%84%A4%EC%9D%B4%EB%B2%84%EC%9B%B9%ED%88%B0%EC%B6%94%EC%B2%9C%EC%8B%9C%EC%8A%A4%ED%85%9C?node-id=0%3A1)
+# 팀원 소개
 
-네이버 웹툰 추천 시스템 구성도
+| 직책 | 이름 | 이메일 |
+| --- | --- | --- |
+| 팀장 | 김규현 | [kkh2742@gmail.com](mailto:kkh2742@gmail.com) |
+| 팀원 | 천승현 | [cjstmdgusqw@gmail.com](mailto:cjstmdgusqw@gmail.com) |
+| 팀원 | 이현재 | [hyunjae0723@gmail.com](mailto:hyunjae0723@gmail.com) |
+| 팀원 | 김재원 | [jaewoniik94@gmail.com](mailto:jaewoniik94@gmail.com) |
+| 팀원 | 조인걸 | [whdlsrjf91@naver.com](mailto:whdlsrjf91@naver.com) |
 
-Untitled
+---
 
-login
+# **😎 팀원별 역할**
 
-Untitled
+- 백엔드 : 조인걸, 김재원
+- 프론트엔드 : 이현재
+- AI : 김규현, 천승현
 
-main
+---
 
-Untitled
+# **🌈 우리팀의 약속**
 
-signup
+- 서로의 의견을 존중해 주기
+- 프로젝트가 어렵고 힘들어도 웃기
+- 주말에도 슬랙을 통한 활발한 의사소통
+- 함께 성장하며 서로가 서로의 멘토 되어주기
 
-Untitled
+---
 
-detail
+# **🛠️ 개발해야 할 기능**
 
-Untitled
+## **💡 필수 기능**
 
-mypage
+1. Django Rest Framework의 CBV(Class Base VIew) 를 활용해 구현해주세요
+2. Serializer의 검증/생성/직렬화 기능들을 활용해주세요
+3. 하나의 github 레포지토리에서 기능별 혹은 개인별 브랜치를 사용해서 협업해주세요.
+4. django의 기본 user model을 사용하는 것이 아닌, custom user model을 생성하고 사용해주세요
+5. 회원가입 / 로그인과 같은 회원 기능을 포함해주세요.
+6. 게시판 등 CRUD 기능을 포함해주세요.
+7. 모델링을 할 때 one-to-one와 many-to-many 기능을 활용해주세요
+8. 콘텐츠는 팀에서 자유롭게 선정해주세요.
+9. 특강으로 배우게 될 추천시스템(협업필터링)을 활용해주세요.
+    1. 크롤링한 데이터를 바탕으로 유사한 콘텐츠를 추천해주어야 합니다
+    2. 영화 추천 사이트를 만들어도 좋고, 유튜브 영상을 추천하는 사이트를 만드셔도 좋습니다.
 
-Untitled
+## 💡 추가 기능
 
-modify
+1. aws에 프로젝트 배포
+    1. AWS EC2를 이용해 장고 프로젝트를 배포해 주세요
+2. 프론트엔드를 AWS S3로 배포하기
+3. 도메인 구매 및 연동하기
+4. https 적용하기
 
-Untitled
+---
 
-review list
+# **📋** 와이어프레임
 
-⭐ 컨벤션
-🍀Branch
-user
-
-review
-
-webtoon
-
-recommend
-
-프론트엔드
-
-브랜치 (app 별로)
-백엔드
-
-브랜치 (app 별로)
-🍀Commit Message
-`Commit Type
-
-Add : 새로운 파일 추가
-Feat : 새로운 기능 추가/수정/삭제
-Fix : 버그 수정
-Update : 기존 기능 추가/수정/삭제
-Comment : 주석 관련
-Docs : 문서 수정
-Design : CSS 등 사용자 UI 디자인 변경
-Style: 코드에 영향을 주지 않는 변경사항 / 코드 포맷 변경, 새미 콜론 누락, 코드 수정이 없는 경우
-Refactor: 코드 리팩토링
-Rename : 파일 혹은 폴더명을 수정하거나 옮기는 작업만인 경우
-Remove : 파일을 삭제하는 작업만 수행한 경우`
-`Subject
-
-50자를 넘기지 않고, 커밋 타입을 준수함.
-Body
-
-72자를 넘기지 않고, 모든 커밋에 본문 내용을 작성할 필요는 없음.`
-[Git Commit Message : 네이버 블로그 (naver.com)](https://m.blog.naver.com/PostView.naver?isHttpsRedirect=true&blogId=skykbc&logNo=222016405016)
-
-🍀Pull Request
-PR 타입(하나 이상의 PR 타입 선택)
- 디자인 변경
- 기능 추가
- 기능 삭제
- 버그 수정
- 의존성, 환경 변수, 빌드 관련 코드 업데이트
-반영 브랜치
-작업 브랜치 -> PR 요청 브랜치
-변경 사항
-변경사항 상세 설명
-테스트 결과
-사진 설명
-
-(사진 업로드)
-📋 ERD
-erdcloud - [**링크**](https://erdcloud.com/d/GD9yyicQEbrN3TTcf)
-
-NWRS (1).png
-
-❤️[API](https://www.notion.so/ffa36c02f2b54bd691fcae6c91927c9f) 개발
-API
-
-개발 일정
-(여기에 실시간으로 업데이트 해주면 됩니다)
-
-[제목 없음](https://www.notion.so/cc0906c5e0c64b4da9eac82004ab34c6)
-
-발제 내용 : [[[221102] 내배캠 AI 3회차 발제 - 추천 시스템 프로젝트 발제 (notion.so)](https://www.notion.so/221102-AI-3-e5dc3a4b38e7475b9e706f7a78705103)](https://www.notion.so/221102-AI-3-e5dc3a4b38e7475b9e706f7a78705103)
-프로젝트 주제
-DRF(Django Rest Framework), ML(Machine Learning)을 활용한 네이버 웹툰 추천 시스템
-
-팀원 소개
-직책	이름	이메일
-팀장	김규현	[kkh2742@gmail.com](mailto:kkh2742@gmail.com)
-팀원	천승현	[cjstmdgusqw@gmail.com](mailto:cjstmdgusqw@gmail.com)
-팀원	이현재	[hyunjae0723@gmail.com](mailto:hyunjae0723@gmail.com)
-팀원	김재원	[jaewoniik94@gmail.com](mailto:jaewoniik94@gmail.com)
-팀원	조인걸	[whdlsrjf91@naver.com](mailto:whdlsrjf91@naver.com)
-😎 팀원별 역할
-백엔드 : 조인걸, 김재원
-프론트엔드 : 이현재
-AI : 김규현, 천승현
-🌈 우리팀의 약속
-서로의 의견을 존중해 주기
-프로젝트가 어렵고 힘들어도 웃기
-주말에도 슬랙을 통한 활발한 의사소통
-함께 성장하며 서로가 서로의 멘토 되어주기
-🛠️ 개발해야 할 기능
-💡 필수 기능
-Django Rest Framework의 CBV(Class Base VIew) 를 활용해 구현해주세요
-Serializer의 검증/생성/직렬화 기능들을 활용해주세요
-하나의 github 레포지토리에서 기능별 혹은 개인별 브랜치를 사용해서 협업해주세요.
-django의 기본 user model을 사용하는 것이 아닌, custom user model을 생성하고 사용해주세요
-회원가입 / 로그인과 같은 회원 기능을 포함해주세요.
-게시판 등 CRUD 기능을 포함해주세요.
-모델링을 할 때 one-to-one와 many-to-many 기능을 활용해주세요
-콘텐츠는 팀에서 자유롭게 선정해주세요.
-특강으로 배우게 될 추천시스템(협업필터링)을 활용해주세요.
-크롤링한 데이터를 바탕으로 유사한 콘텐츠를 추천해주어야 합니다
-영화 추천 사이트를 만들어도 좋고, 유튜브 영상을 추천하는 사이트를 만드셔도 좋습니다.
-💡 추가 기능
-aws에 프로젝트 배포
-AWS EC2를 이용해 장고 프로젝트를 배포해 주세요
-프론트엔드를 AWS S3로 배포하기
-도메인 구매 및 연동하기
-https 적용하기
-📋 와이어프레임
 [[Recently viewed – Figma](https://www.figma.com/files/recent?fuid=1157117649543888142)](https://www.figma.com/files/recent?fuid=1157117649543888142)
 
-https://www.figma.com/file/bT7KVsFBaODQzTubsSoJGr/%EB%84%A4%EC%9D%B4%EB%B2%84%EC%9B%B9%ED%88%B0%EC%B6%94%EC%B2%9C%EC%8B%9C%EC%8A%A4%ED%85%9C?node-id=0%3A1
+[https://www.figma.com/file/bT7KVsFBaODQzTubsSoJGr/%EB%84%A4%EC%9D%B4%EB%B2%84%EC%9B%B9%ED%88%B0%EC%B6%94%EC%B2%9C%EC%8B%9C%EC%8A%A4%ED%85%9C?node-id=0%3A1](https://www.figma.com/file/bT7KVsFBaODQzTubsSoJGr/%EB%84%A4%EC%9D%B4%EB%B2%84%EC%9B%B9%ED%88%B0%EC%B6%94%EC%B2%9C%EC%8B%9C%EC%8A%A4%ED%85%9C?node-id=0%3A1)
 
-네이버 웹툰 추천 시스템 구성도
+- 네이버 웹툰 추천 시스템 구성도
+    
+    ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b1879192-f4bf-4063-ab38-736e70a996ab/Untitled.png)
+    
+    login
+    
+    ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a50279f4-e3a2-456c-84b9-aee69ddaef28/Untitled.png)
+    
+    main
+    
+    ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/6eb61aff-3d66-4669-a212-fcf79ada8d7c/Untitled.png)
+    
+    signup
+    
+    ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a0bc7f6f-3a1d-4917-b4bf-fe214c0ad9dd/Untitled.png)
+    
+    detail
+    
+    ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/8b786fe3-38e9-4431-98ff-34f588c67013/Untitled.png)
+    
+    mypage
+    
+    ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b3c74390-077a-4278-8835-666d3885081c/Untitled.png)
+    
+    modify
+    
+    ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/e4b68cbf-4a94-4a93-908f-589cf8385020/Untitled.png)
+    
+    review list
+    
 
-Untitled
+---
 
-login
+# **⭐ 컨벤션**
 
-Untitled
+## 🍀Branch
 
-main
+- user
+- **review**
+- **webtoon**
+- **recommend**
 
-Untitled
+- 프론트엔드
+    - 브랜치 (app 별로)
+- 백엔드
+    - 브랜치 (app 별로)
 
-signup
+## 🍀Commit Message
 
-Untitled
-
-detail
-
-Untitled
-
-mypage
-
-Untitled
-
-modify
-
-Untitled
-
-review list
-
-⭐ 컨벤션
-🍀Branch
-user
-
-review
-
-webtoon
-
-recommend
-
-프론트엔드
-
-브랜치 (app 별로)
-백엔드
-
-브랜치 (app 별로)
-🍀Commit Message
 `Commit Type
+- Add : 새로운 파일 추가
+- Feat : 새로운 기능 추가/수정/삭제
+- Fix : 버그 수정
+- Update : 기존 기능 추가/수정/삭제
+- Comment : 주석 관련
+- Docs : 문서 수정
+- Design : CSS 등 사용자 UI 디자인 변경
+- Style: 코드에 영향을 주지 않는 변경사항 /  코드 포맷 변경, 새미 콜론 누락, 코드 수정이 없는 경우
+- Refactor: 코드 리팩토링
+- Rename : 파일 혹은 폴더명을 수정하거나 옮기는 작업만인 경우
+- Remove : 파일을 삭제하는 작업만 수행한 경우`
 
-Add : 새로운 파일 추가
-Feat : 새로운 기능 추가/수정/삭제
-Fix : 버그 수정
-Update : 기존 기능 추가/수정/삭제
-Comment : 주석 관련
-Docs : 문서 수정
-Design : CSS 등 사용자 UI 디자인 변경
-Style: 코드에 영향을 주지 않는 변경사항 / 코드 포맷 변경, 새미 콜론 누락, 코드 수정이 없는 경우
-Refactor: 코드 리팩토링
-Rename : 파일 혹은 폴더명을 수정하거나 옮기는 작업만인 경우
-Remove : 파일을 삭제하는 작업만 수행한 경우`
 `Subject
+- 50자를 넘기지 않고, 커밋 타입을 준수함.
 
-50자를 넘기지 않고, 커밋 타입을 준수함.
-Body
+ Body
+- 72자를 넘기지 않고, 모든 커밋에 본문 내용을 작성할 필요는 없음.`
 
-72자를 넘기지 않고, 모든 커밋에 본문 내용을 작성할 필요는 없음.`
 [[Git Commit Message : 네이버 블로그 (naver.com)](https://m.blog.naver.com/PostView.naver?isHttpsRedirect=true&blogId=skykbc&logNo=222016405016)](https://m.blog.naver.com/PostView.naver?isHttpsRedirect=true&blogId=skykbc&logNo=222016405016)
 
-🍀Pull Request
-PR 타입(하나 이상의 PR 타입 선택)
- 디자인 변경
- 기능 추가
- 기능 삭제
- 버그 수정
- 의존성, 환경 변수, 빌드 관련 코드 업데이트
-반영 브랜치
-작업 브랜치 -> PR 요청 브랜치
-변경 사항
-변경사항 상세 설명
-테스트 결과
-사진 설명
+## 🍀**Pull Request**
 
-(사진 업로드)
-📋 ERD
-erdcloud - [**링크**](https://erdcloud.com/d/GD9yyicQEbrN3TTcf)
+### PR 타입(하나 이상의 PR 타입 선택)
 
-NWRS (1).png
+- [ ]  디자인 변경
+- [ ]  기능 추가
+- [ ]  기능 삭제
+- [ ]  버그 수정
+- [ ]  의존성, 환경 변수, 빌드 관련 코드 업데이트
 
-❤️API 개발
+### 반영 브랜치
+
+- 작업 브랜치 -> PR 요청 브랜치
+
+### 변경 사항
+
+- 변경사항 상세 설명
+
+### 테스트 결과
+
+- 사진 설명
+
+      (사진 업로드)
+
+---
+
+# **`📋 ERD`**
+
+`erdcloud - [**링`크**](https://erdcloud.com/d/GD9yyicQEbrN3TTcf)
+
+![NWRS (1).png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/9e299567-7971-42eb-a06f-c5aa19301838/NWRS_(1).png)
+
+---
+
+# ❤️API 개발
+
 [[API](https://www.notion.so/ffa36c02f2b54bd691fcae6c91927c9f)](https://www.notion.so/ffa36c02f2b54bd691fcae6c91927c9f)
 
-개발 일정
+# 개발 일정
+
 (여기에 실시간으로 업데이트 해주면 됩니다)
 
 [[제목 없음](https://www.notion.so/cc0906c5e0c64b4da9eac82004ab34c6)](https://www.notion.so/cc0906c5e0c64b4da9eac82004ab34c6)
+
