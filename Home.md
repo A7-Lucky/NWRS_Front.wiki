@@ -358,3 +358,9 @@ DRF(Django Rest Framework), ML(Machine Learning)을 활용한 네이버 웹툰 �
 
 [[제목 없음](https://www.notion.so/cc0906c5e0c64b4da9eac82004ab34c6)](https://www.notion.so/cc0906c5e0c64b4da9eac82004ab34c6)
 
+---
+
+# 시연 영상
+
+https://www.youtube.com/watch?v=rAbO0dIBcmI
+
